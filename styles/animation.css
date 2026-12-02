@@ -1,0 +1,12 @@
+.digit.flipping .flip-top {
+  animation: fold-away 420ms cubic-bezier(.38, .02, .72, .34) forwards;
+}
+.digit.flipping .flip-bottom {
+  animation: fold-in 420ms cubic-bezier(.16, .72, .24, 1) 420ms forwards;
+}
+@keyframes fold-away { from { transform: rotateX(0); } to { transform: rotateX(-90deg); } }
+@keyframes fold-in { from { transform: rotateX(90deg); } to { transform: rotateX(0); } }
+@keyframes breathe {
+  0%, 100% { opacity: .68; filter: drop-shadow(0 0 1px var(--glow-color)); }
+  50% { opacity: 1; filter: drop-shadow(0 0 9px var(--glow-color)); }
+}

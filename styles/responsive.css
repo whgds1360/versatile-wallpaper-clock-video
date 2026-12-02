@@ -1,0 +1,10 @@
+@media (max-width: 640px) {
+  :root { --digit-width: clamp(38px, 10.4vw, 62px); --digit-height: clamp(66px, 14vh, 100px); --digit-gap: 3px; --group-gap: 4px; }
+  .clock { padding: 12px; gap: 5px; }
+  .separator { font-size: clamp(42px, 10vw, 66px); }
+  .num { font-size: clamp(43px, 12.5vw, 78px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+  .video { transition-duration: .01ms !important; }
+}

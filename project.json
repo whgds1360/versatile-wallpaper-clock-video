@@ -1,0 +1,117 @@
+{
+  "contentrating": "Everyone",
+  "description": "Обои с видеофоном и плавными переворачивающимися часами.",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.06 0.05 0.09"
+      },
+      "video": {
+        "order": 1,
+        "text": "Видеофон",
+        "type": "file",
+        "fileType": "video",
+        "value": ""
+      },
+      "showseconds": {
+        "order": 2,
+        "text": "Показывать секунды",
+        "type": "bool",
+        "value": true
+      },
+      "hourformat": {
+        "order": 3,
+        "text": "Формат времени",
+        "type": "combo",
+        "value": "24",
+        "options": [
+          { "label": "24 часа", "value": "24" },
+          { "label": "12 часов", "value": "12" }
+        ]
+      },
+      "clockcolor": {
+        "order": 4,
+        "text": "Цвет цифр",
+        "type": "color",
+        "value": "0.97 0.96 1"
+      },
+      "clockscale": {
+        "order": 5,
+        "text": "Размер часов",
+        "type": "slider",
+        "value": 100,
+        "min": 60,
+        "max": 130
+      },
+      "clockx": {
+        "order": 6,
+        "text": "Положение по горизонтали",
+        "type": "slider",
+        "value": 50,
+        "min": 10,
+        "max": 90
+      },
+      "clocky": {
+        "order": 7,
+        "text": "Положение по вертикали",
+        "type": "slider",
+        "value": 50,
+        "min": 10,
+        "max": 90
+      },
+      "clocktransparency": {
+        "order": 8,
+        "text": "Прозрачность часов",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100
+      },
+      "showframe": {
+        "order": 9,
+        "text": "Показывать рамку",
+        "type": "bool",
+        "value": true
+      },
+      "frameopacity": {
+        "order": 10,
+        "text": "Прозрачность рамки",
+        "type": "slider",
+        "value": 16,
+        "min": 0,
+        "max": 100
+      },
+      "framethickness": {
+        "order": 11,
+        "text": "Толщина рамки",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 4
+      },
+      "shade": {
+        "order": 12,
+        "text": "Затемнение видео",
+        "type": "slider",
+        "value": 32,
+        "min": 0,
+        "max": 70
+      },
+      "audio": {
+        "order": 13,
+        "text": "Звук видео",
+        "type": "bool",
+        "value": false
+      }
+    }
+  },
+  "tags": ["Technology", "Video"],
+  "title": "Flip-Flop Video Clock",
+  "type": "web",
+  "version": 1,
+  "visibility": "private"
+}

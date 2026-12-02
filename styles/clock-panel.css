@@ -3,7 +3,7 @@
   left: var(--clock-x);
   top: var(--clock-y);
   transform: translate(-50%, -50%);
-  filter: drop-shadow(0 26px 42px rgba(0, 0, 0, .35));
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, .24));
   opacity: var(--clock-opacity);
 }
 .clock-shell.frame-hidden { filter: none; }
@@ -13,13 +13,13 @@
   gap: var(--group-gap);
   transform: scale(var(--clock-scale));
   transform-origin: center;
-  padding: clamp(13px, 2.2vw, 28px) clamp(16px, 2.6vw, 34px);
+  padding: clamp(16px, 1.4583vw, 28px) clamp(20px, 1.6667vw, 32px);
   border: var(--frame-width) solid rgba(255,255,255,var(--frame-opacity));
   border-radius: clamp(18px, 2vw, 28px);
   background: linear-gradient(145deg, rgba(20, 20, 29, var(--panel-opacity)), rgba(8, 9, 15, var(--panel-opacity)));
   box-shadow: inset 0 1px rgba(255,255,255,.13), 0 12px 45px rgba(0,0,0,.16);
-  -webkit-backdrop-filter: blur(15px);
-  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
 }
 .clock.no-frame {
   border-color: transparent;
@@ -33,10 +33,10 @@
   margin: 0 clamp(0px, .1vw, 2px);
   padding-bottom: .07em;
   color: var(--glow-color);
-  font-size: clamp(46px, 8.5vw, 125px);
+  font-size: clamp(46px, 5.8333vw, 112px);
   font-weight: 500;
   line-height: 1;
-  text-shadow: 0 0 18px color-mix(in srgb, var(--glow-color) 75%, transparent);
+  text-shadow: 0 0 8px color-mix(in srgb, var(--glow-color) 68%, transparent);
   animation: breathe 1.35s ease-in-out infinite;
 }
 .separator[data-before="seconds"] { animation-delay: .16s; }

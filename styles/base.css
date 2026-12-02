@@ -10,11 +10,11 @@
   --panel-opacity: .55;
   --frame-opacity: .16;
   --frame-width: 1px;
-  --digit-width: clamp(48px, 8.1vw, 122px);
-  --digit-height: clamp(78px, 15.8vh, 174px);
-  --digit-radius: clamp(8px, 0.9vw, 14px);
-  --digit-gap: clamp(4px, 0.7vw, 11px);
-  --group-gap: clamp(6px, 0.9vw, 14px);
+  --digit-width: clamp(48px, 6.25vw, 120px);
+  --digit-height: clamp(78px, 15.5556vh, 168px);
+  --digit-radius: clamp(8px, 0.625vw, 12px);
+  --digit-gap: clamp(4px, 0.4167vw, 8px);
+  --group-gap: clamp(6px, 0.625vw, 12px);
 }
 
 * { box-sizing: border-box; }
